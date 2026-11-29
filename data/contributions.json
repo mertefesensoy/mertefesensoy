@@ -2,14 +2,14 @@
   "schema_version": 1,
   "username": "mertefesensoy",
   "source": "https://github.com/users/mertefesensoy/contributions",
-  "generated_at": "2026-11-28T15:39:15Z",
+  "generated_at": "2026-11-29T15:40:13Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28",
-    "days": 371
+    "start": "2025-11-30",
+    "end": "2026-11-29",
+    "days": 365
   },
   "stats": {
-    "yearly_total": 5779,
+    "yearly_total": 5772,
     "current_streak": 59,
     "longest_streak": 59,
     "best_day": {
@@ -17,7 +17,7 @@
       "count": 246
     },
     "monthly_totals": {
-      "2025-11": 7,
+      "2025-11": 0,
       "2025-12": 73,
       "2026-01": 230,
       "2026-02": 129,
@@ -33,41 +33,6 @@
     }
   },
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 5,
-      "level": 1
-    },
-    {
-      "date": "2025-11-25",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1887,6 +1852,11 @@
       "date": "2026-11-28",
       "count": 5,
       "level": 1
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0,
+      "level": 0
     }
   ]
 }
