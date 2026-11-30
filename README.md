@@ -39,7 +39,7 @@
 <img src="./contrib-heatmap.svg" width="860" alt="IBM-blue 53-week public GitHub contribution calendar for Mert Efe Şensoy, with total and streak statistics." />
 
 <!-- PROFILE_STATS:START -->
-<p align="center"><sub><strong>GITHUB.ACTIVITY / LAST 12 MONTHS</strong> · Total: 5,772 contributions · Current streak: 59 days · Longest streak: 59 days · Best day: 246 contributions on 2026-10-14 · Generated: 2026-11-29</sub></p>
+<p align="center"><sub><strong>GITHUB.ACTIVITY / LAST 12 MONTHS</strong> · Total: 5,772 contributions · Current streak: 0 days · Longest streak: 59 days · Best day: 246 contributions on 2026-10-14 · Generated: 2026-11-30</sub></p>
 <!-- PROFILE_STATS:END -->
 
 <br>
