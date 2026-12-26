@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="888" height="166" viewBox="0 0 888 166" role="img" aria-labelledby="calendar-title calendar-desc" focusable="false">
 <title id="calendar-title">mertefesensoy&#x27;s 53-week GitHub contribution signal</title>
-<desc id="calendar-desc">Contribution calendar from 2025-12-21 through 2026-12-25, totaling 6,757 contributions. Current streak: 86 days; longest streak: 86 days.</desc>
+<desc id="calendar-desc">Contribution calendar from 2025-12-21 through 2026-12-26, totaling 7,046 contributions. Current streak: 87 days; longest streak: 87 days.</desc>
 <defs><pattern id="heatmap-scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3.5H888" stroke="#f2f6fc" stroke-opacity=".018"/></pattern></defs>
 <style>
 text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,Consolas,monospace; }
@@ -89,7 +89,7 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-0" x="66" y="60" width="13" height="13" rx="2" fill="#161b22" data-date="2026-01-06" data-count="0" style="--delay:0.202s">
 <title>No contributions on January 06, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="66" y="76" width="13" height="13" rx="2" fill="#054ada" data-date="2026-01-07" data-count="30" style="--delay:0.238s">
+<rect class="contribution-cell level-1 active" x="66" y="76" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-01-07" data-count="30" style="--delay:0.238s">
 <title>30 contributions on January 07, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="66" y="92" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-01-08" data-count="8" style="--delay:0.273s">
@@ -104,7 +104,7 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-1 active" x="82" y="28" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-01-11" data-count="18" style="--delay:0.195s">
 <title>18 contributions on January 11, 2026</title>
 </rect>
-<rect class="contribution-cell level-4 active" x="82" y="44" width="13" height="13" rx="2" fill="#78a9ff" data-date="2026-01-12" data-count="98" style="--delay:0.231s">
+<rect class="contribution-cell level-2 active" x="82" y="44" width="13" height="13" rx="2" fill="#054ada" data-date="2026-01-12" data-count="98" style="--delay:0.231s">
 <title>98 contributions on January 12, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="82" y="60" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-01-13" data-count="8" style="--delay:0.267s">
@@ -188,7 +188,7 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-1 active" x="146" y="28" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-02-08" data-count="13" style="--delay:0.456s">
 <title>13 contributions on February 08, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="146" y="44" width="13" height="13" rx="2" fill="#054ada" data-date="2026-02-09" data-count="32" style="--delay:0.492s">
+<rect class="contribution-cell level-1 active" x="146" y="44" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-02-09" data-count="32" style="--delay:0.492s">
 <title>32 contributions on February 09, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="146" y="60" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-02-10" data-count="8" style="--delay:0.527s">
@@ -506,7 +506,7 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-1 active" x="386" y="44" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-05-25" data-count="6" style="--delay:1.468s">
 <title>6 contributions on May 25, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="386" y="60" width="13" height="13" rx="2" fill="#054ada" data-date="2026-05-26" data-count="38" style="--delay:1.504s">
+<rect class="contribution-cell level-1 active" x="386" y="60" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-05-26" data-count="38" style="--delay:1.504s">
 <title>38 contributions on May 26, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="386" y="76" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-05-27" data-count="10" style="--delay:1.540s">
@@ -524,7 +524,7 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-1 active" x="402" y="28" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-05-31" data-count="2" style="--delay:1.497s">
 <title>2 contributions on May 31, 2026</title>
 </rect>
-<rect class="contribution-cell level-3 active" x="402" y="44" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-06-01" data-count="62" style="--delay:1.533s">
+<rect class="contribution-cell level-2 active" x="402" y="44" width="13" height="13" rx="2" fill="#054ada" data-date="2026-06-01" data-count="62" style="--delay:1.533s">
 <title>62 contributions on June 01, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="402" y="60" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-06-02" data-count="17" style="--delay:1.569s">
@@ -710,7 +710,7 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-1 active" x="530" y="124" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-08-01" data-count="18" style="--delay:2.233s">
 <title>18 contributions on August 01, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="546" y="28" width="13" height="13" rx="2" fill="#054ada" data-date="2026-08-02" data-count="36" style="--delay:2.083s">
+<rect class="contribution-cell level-1 active" x="546" y="28" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-08-02" data-count="36" style="--delay:2.083s">
 <title>36 contributions on August 02, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="546" y="44" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-08-03" data-count="17" style="--delay:2.119s">
@@ -725,7 +725,7 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-1 active" x="546" y="92" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-08-06" data-count="12" style="--delay:2.226s">
 <title>12 contributions on August 06, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="546" y="108" width="13" height="13" rx="2" fill="#054ada" data-date="2026-08-07" data-count="37" style="--delay:2.262s">
+<rect class="contribution-cell level-1 active" x="546" y="108" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-08-07" data-count="37" style="--delay:2.262s">
 <title>37 contributions on August 07, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="546" y="124" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-08-08" data-count="28" style="--delay:2.298s">
@@ -746,7 +746,7 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-1 active" x="562" y="92" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-08-13" data-count="17" style="--delay:2.292s">
 <title>17 contributions on August 13, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="562" y="108" width="13" height="13" rx="2" fill="#054ada" data-date="2026-08-14" data-count="31" style="--delay:2.327s">
+<rect class="contribution-cell level-1 active" x="562" y="108" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-08-14" data-count="31" style="--delay:2.327s">
 <title>31 contributions on August 14, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="562" y="124" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-08-15" data-count="10" style="--delay:2.363s">
@@ -755,7 +755,7 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-1 active" x="578" y="28" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-08-16" data-count="23" style="--delay:2.213s">
 <title>23 contributions on August 16, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="578" y="44" width="13" height="13" rx="2" fill="#054ada" data-date="2026-08-17" data-count="33" style="--delay:2.249s">
+<rect class="contribution-cell level-1 active" x="578" y="44" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-08-17" data-count="33" style="--delay:2.249s">
 <title>33 contributions on August 17, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="578" y="60" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-08-18" data-count="27" style="--delay:2.285s">
@@ -764,7 +764,7 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-1 active" x="578" y="76" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-08-19" data-count="24" style="--delay:2.321s">
 <title>24 contributions on August 19, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="578" y="92" width="13" height="13" rx="2" fill="#054ada" data-date="2026-08-20" data-count="34" style="--delay:2.357s">
+<rect class="contribution-cell level-1 active" x="578" y="92" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-08-20" data-count="34" style="--delay:2.357s">
 <title>34 contributions on August 20, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="578" y="108" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-08-21" data-count="9" style="--delay:2.392s">
@@ -782,28 +782,28 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-1 active" x="594" y="60" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-08-25" data-count="8" style="--delay:2.350s">
 <title>8 contributions on August 25, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="594" y="76" width="13" height="13" rx="2" fill="#054ada" data-date="2026-08-26" data-count="43" style="--delay:2.386s">
+<rect class="contribution-cell level-1 active" x="594" y="76" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-08-26" data-count="43" style="--delay:2.386s">
 <title>43 contributions on August 26, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="594" y="92" width="13" height="13" rx="2" fill="#054ada" data-date="2026-08-27" data-count="43" style="--delay:2.422s">
+<rect class="contribution-cell level-1 active" x="594" y="92" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-08-27" data-count="43" style="--delay:2.422s">
 <title>43 contributions on August 27, 2026</title>
 </rect>
-<rect class="contribution-cell level-3 active" x="594" y="108" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-08-28" data-count="64" style="--delay:2.458s">
+<rect class="contribution-cell level-2 active" x="594" y="108" width="13" height="13" rx="2" fill="#054ada" data-date="2026-08-28" data-count="64" style="--delay:2.458s">
 <title>64 contributions on August 28, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="594" y="124" width="13" height="13" rx="2" fill="#054ada" data-date="2026-08-29" data-count="30" style="--delay:2.493s">
+<rect class="contribution-cell level-1 active" x="594" y="124" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-08-29" data-count="30" style="--delay:2.493s">
 <title>30 contributions on August 29, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="610" y="28" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-08-30" data-count="18" style="--delay:2.344s">
 <title>18 contributions on August 30, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="610" y="44" width="13" height="13" rx="2" fill="#054ada" data-date="2026-08-31" data-count="32" style="--delay:2.379s">
+<rect class="contribution-cell level-1 active" x="610" y="44" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-08-31" data-count="32" style="--delay:2.379s">
 <title>32 contributions on August 31, 2026</title>
 </rect>
-<rect class="contribution-cell level-4 active" x="610" y="60" width="13" height="13" rx="2" fill="#78a9ff" data-date="2026-09-01" data-count="117" style="--delay:2.415s">
+<rect class="contribution-cell level-3 active" x="610" y="60" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-09-01" data-count="117" style="--delay:2.415s">
 <title>117 contributions on September 01, 2026</title>
 </rect>
-<rect class="contribution-cell level-3 active" x="610" y="76" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-09-02" data-count="59" style="--delay:2.451s">
+<rect class="contribution-cell level-2 active" x="610" y="76" width="13" height="13" rx="2" fill="#054ada" data-date="2026-09-02" data-count="59" style="--delay:2.451s">
 <title>59 contributions on September 02, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="610" y="92" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-09-03" data-count="23" style="--delay:2.487s">
@@ -812,46 +812,46 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-1 active" x="610" y="108" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-09-04" data-count="20" style="--delay:2.523s">
 <title>20 contributions on September 04, 2026</title>
 </rect>
-<rect class="contribution-cell level-3 active" x="610" y="124" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-09-05" data-count="68" style="--delay:2.558s">
+<rect class="contribution-cell level-2 active" x="610" y="124" width="13" height="13" rx="2" fill="#054ada" data-date="2026-09-05" data-count="68" style="--delay:2.558s">
 <title>68 contributions on September 05, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="626" y="28" width="13" height="13" rx="2" fill="#054ada" data-date="2026-09-06" data-count="47" style="--delay:2.409s">
+<rect class="contribution-cell level-1 active" x="626" y="28" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-09-06" data-count="47" style="--delay:2.409s">
 <title>47 contributions on September 06, 2026</title>
 </rect>
-<rect class="contribution-cell level-3 active" x="626" y="44" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-09-07" data-count="68" style="--delay:2.444s">
+<rect class="contribution-cell level-2 active" x="626" y="44" width="13" height="13" rx="2" fill="#054ada" data-date="2026-09-07" data-count="68" style="--delay:2.444s">
 <title>68 contributions on September 07, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="626" y="60" width="13" height="13" rx="2" fill="#054ada" data-date="2026-09-08" data-count="34" style="--delay:2.480s">
+<rect class="contribution-cell level-1 active" x="626" y="60" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-09-08" data-count="34" style="--delay:2.480s">
 <title>34 contributions on September 08, 2026</title>
 </rect>
-<rect class="contribution-cell level-3 active" x="626" y="76" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-09-09" data-count="74" style="--delay:2.516s">
+<rect class="contribution-cell level-2 active" x="626" y="76" width="13" height="13" rx="2" fill="#054ada" data-date="2026-09-09" data-count="74" style="--delay:2.516s">
 <title>74 contributions on September 09, 2026</title>
 </rect>
-<rect class="contribution-cell level-4 active" x="626" y="92" width="13" height="13" rx="2" fill="#78a9ff" data-date="2026-09-10" data-count="117" style="--delay:2.552s">
+<rect class="contribution-cell level-3 active" x="626" y="92" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-09-10" data-count="117" style="--delay:2.552s">
 <title>117 contributions on September 10, 2026</title>
 </rect>
 <rect class="contribution-cell level-2 active" x="626" y="108" width="13" height="13" rx="2" fill="#054ada" data-date="2026-09-11" data-count="55" style="--delay:2.588s">
 <title>55 contributions on September 11, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="626" y="124" width="13" height="13" rx="2" fill="#054ada" data-date="2026-09-12" data-count="46" style="--delay:2.624s">
+<rect class="contribution-cell level-1 active" x="626" y="124" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-09-12" data-count="46" style="--delay:2.624s">
 <title>46 contributions on September 12, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="642" y="28" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-09-13" data-count="26" style="--delay:2.474s">
 <title>26 contributions on September 13, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="642" y="44" width="13" height="13" rx="2" fill="#054ada" data-date="2026-09-14" data-count="45" style="--delay:2.510s">
+<rect class="contribution-cell level-1 active" x="642" y="44" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-09-14" data-count="45" style="--delay:2.510s">
 <title>45 contributions on September 14, 2026</title>
 </rect>
-<rect class="contribution-cell level-4 active" x="642" y="60" width="13" height="13" rx="2" fill="#78a9ff" data-date="2026-09-15" data-count="96" style="--delay:2.545s">
+<rect class="contribution-cell level-2 active" x="642" y="60" width="13" height="13" rx="2" fill="#054ada" data-date="2026-09-15" data-count="96" style="--delay:2.545s">
 <title>96 contributions on September 15, 2026</title>
 </rect>
-<rect class="contribution-cell level-4 active" x="642" y="76" width="13" height="13" rx="2" fill="#78a9ff" data-date="2026-09-16" data-count="95" style="--delay:2.581s">
+<rect class="contribution-cell level-2 active" x="642" y="76" width="13" height="13" rx="2" fill="#054ada" data-date="2026-09-16" data-count="95" style="--delay:2.581s">
 <title>95 contributions on September 16, 2026</title>
 </rect>
-<rect class="contribution-cell level-3 active" x="642" y="92" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-09-17" data-count="79" style="--delay:2.617s">
+<rect class="contribution-cell level-2 active" x="642" y="92" width="13" height="13" rx="2" fill="#054ada" data-date="2026-09-17" data-count="79" style="--delay:2.617s">
 <title>79 contributions on September 17, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="642" y="108" width="13" height="13" rx="2" fill="#054ada" data-date="2026-09-18" data-count="35" style="--delay:2.653s">
+<rect class="contribution-cell level-1 active" x="642" y="108" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-09-18" data-count="35" style="--delay:2.653s">
 <title>35 contributions on September 18, 2026</title>
 </rect>
 <rect class="contribution-cell level-0" x="642" y="124" width="13" height="13" rx="2" fill="#161b22" data-date="2026-09-19" data-count="0" style="--delay:2.689s">
@@ -896,7 +896,7 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-2 active" x="674" y="108" width="13" height="13" rx="2" fill="#054ada" data-date="2026-10-02" data-count="52" style="--delay:2.783s">
 <title>52 contributions on October 02, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="674" y="124" width="13" height="13" rx="2" fill="#054ada" data-date="2026-10-03" data-count="32" style="--delay:2.819s">
+<rect class="contribution-cell level-1 active" x="674" y="124" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-10-03" data-count="32" style="--delay:2.819s">
 <title>32 contributions on October 03, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="690" y="28" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-10-04" data-count="4" style="--delay:2.669s">
@@ -926,7 +926,7 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-1 active" x="706" y="44" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-10-12" data-count="21" style="--delay:2.770s">
 <title>21 contributions on October 12, 2026</title>
 </rect>
-<rect class="contribution-cell level-3 active" x="706" y="60" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-10-13" data-count="61" style="--delay:2.806s">
+<rect class="contribution-cell level-2 active" x="706" y="60" width="13" height="13" rx="2" fill="#054ada" data-date="2026-10-13" data-count="61" style="--delay:2.806s">
 <title>61 contributions on October 13, 2026</title>
 </rect>
 <rect class="contribution-cell level-4 active" x="706" y="76" width="13" height="13" rx="2" fill="#78a9ff" data-date="2026-10-14" data-count="246" style="--delay:2.842s">
@@ -935,34 +935,34 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-2 active" x="706" y="92" width="13" height="13" rx="2" fill="#054ada" data-date="2026-10-15" data-count="54" style="--delay:2.877s">
 <title>54 contributions on October 15, 2026</title>
 </rect>
-<rect class="contribution-cell level-4 active" x="706" y="108" width="13" height="13" rx="2" fill="#78a9ff" data-date="2026-10-16" data-count="105" style="--delay:2.913s">
+<rect class="contribution-cell level-3 active" x="706" y="108" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-10-16" data-count="105" style="--delay:2.913s">
 <title>105 contributions on October 16, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="706" y="124" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-10-17" data-count="22" style="--delay:2.949s">
 <title>22 contributions on October 17, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="722" y="28" width="13" height="13" rx="2" fill="#054ada" data-date="2026-10-18" data-count="38" style="--delay:2.799s">
+<rect class="contribution-cell level-1 active" x="722" y="28" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-10-18" data-count="38" style="--delay:2.799s">
 <title>38 contributions on October 18, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="722" y="44" width="13" height="13" rx="2" fill="#054ada" data-date="2026-10-19" data-count="31" style="--delay:2.835s">
+<rect class="contribution-cell level-1 active" x="722" y="44" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-10-19" data-count="31" style="--delay:2.835s">
 <title>31 contributions on October 19, 2026</title>
 </rect>
-<rect class="contribution-cell level-4 active" x="722" y="60" width="13" height="13" rx="2" fill="#78a9ff" data-date="2026-10-20" data-count="116" style="--delay:2.871s">
+<rect class="contribution-cell level-3 active" x="722" y="60" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-10-20" data-count="116" style="--delay:2.871s">
 <title>116 contributions on October 20, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="722" y="76" width="13" height="13" rx="2" fill="#054ada" data-date="2026-10-21" data-count="31" style="--delay:2.907s">
+<rect class="contribution-cell level-1 active" x="722" y="76" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-10-21" data-count="31" style="--delay:2.907s">
 <title>31 contributions on October 21, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="722" y="92" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-10-22" data-count="13" style="--delay:2.942s">
 <title>13 contributions on October 22, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="722" y="108" width="13" height="13" rx="2" fill="#054ada" data-date="2026-10-23" data-count="46" style="--delay:2.978s">
+<rect class="contribution-cell level-1 active" x="722" y="108" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-10-23" data-count="46" style="--delay:2.978s">
 <title>46 contributions on October 23, 2026</title>
 </rect>
-<rect class="contribution-cell level-3 active" x="722" y="124" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-10-24" data-count="60" style="--delay:3.014s">
+<rect class="contribution-cell level-2 active" x="722" y="124" width="13" height="13" rx="2" fill="#054ada" data-date="2026-10-24" data-count="60" style="--delay:3.014s">
 <title>60 contributions on October 24, 2026</title>
 </rect>
-<rect class="contribution-cell level-3 active" x="738" y="28" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-10-25" data-count="68" style="--delay:2.864s">
+<rect class="contribution-cell level-2 active" x="738" y="28" width="13" height="13" rx="2" fill="#054ada" data-date="2026-10-25" data-count="68" style="--delay:2.864s">
 <title>68 contributions on October 25, 2026</title>
 </rect>
 <rect class="contribution-cell level-2 active" x="738" y="44" width="13" height="13" rx="2" fill="#054ada" data-date="2026-10-26" data-count="52" style="--delay:2.900s">
@@ -974,46 +974,46 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-2 active" x="738" y="76" width="13" height="13" rx="2" fill="#054ada" data-date="2026-10-28" data-count="55" style="--delay:2.972s">
 <title>55 contributions on October 28, 2026</title>
 </rect>
-<rect class="contribution-cell level-3 active" x="738" y="92" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-10-29" data-count="77" style="--delay:3.008s">
+<rect class="contribution-cell level-2 active" x="738" y="92" width="13" height="13" rx="2" fill="#054ada" data-date="2026-10-29" data-count="77" style="--delay:3.008s">
 <title>77 contributions on October 29, 2026</title>
 </rect>
 <rect class="contribution-cell level-4 active" x="738" y="108" width="13" height="13" rx="2" fill="#78a9ff" data-date="2026-10-30" data-count="151" style="--delay:3.043s">
 <title>151 contributions on October 30, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="738" y="124" width="13" height="13" rx="2" fill="#054ada" data-date="2026-10-31" data-count="49" style="--delay:3.079s">
+<rect class="contribution-cell level-1 active" x="738" y="124" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-10-31" data-count="49" style="--delay:3.079s">
 <title>49 contributions on October 31, 2026</title>
 </rect>
-<rect class="contribution-cell level-3 active" x="754" y="28" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-11-01" data-count="79" style="--delay:2.929s">
+<rect class="contribution-cell level-2 active" x="754" y="28" width="13" height="13" rx="2" fill="#054ada" data-date="2026-11-01" data-count="79" style="--delay:2.929s">
 <title>79 contributions on November 01, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="754" y="44" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-11-02" data-count="26" style="--delay:2.965s">
 <title>26 contributions on November 02, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="754" y="60" width="13" height="13" rx="2" fill="#054ada" data-date="2026-11-03" data-count="32" style="--delay:3.001s">
+<rect class="contribution-cell level-1 active" x="754" y="60" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-11-03" data-count="32" style="--delay:3.001s">
 <title>32 contributions on November 03, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="754" y="76" width="13" height="13" rx="2" fill="#054ada" data-date="2026-11-04" data-count="31" style="--delay:3.037s">
+<rect class="contribution-cell level-1 active" x="754" y="76" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-11-04" data-count="31" style="--delay:3.037s">
 <title>31 contributions on November 04, 2026</title>
 </rect>
-<rect class="contribution-cell level-4 active" x="754" y="92" width="13" height="13" rx="2" fill="#78a9ff" data-date="2026-11-05" data-count="128" style="--delay:3.073s">
+<rect class="contribution-cell level-3 active" x="754" y="92" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-11-05" data-count="128" style="--delay:3.073s">
 <title>128 contributions on November 05, 2026</title>
 </rect>
-<rect class="contribution-cell level-4 active" x="754" y="108" width="13" height="13" rx="2" fill="#78a9ff" data-date="2026-11-06" data-count="99" style="--delay:3.108s">
+<rect class="contribution-cell level-2 active" x="754" y="108" width="13" height="13" rx="2" fill="#054ada" data-date="2026-11-06" data-count="99" style="--delay:3.108s">
 <title>99 contributions on November 06, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="754" y="124" width="13" height="13" rx="2" fill="#054ada" data-date="2026-11-07" data-count="40" style="--delay:3.144s">
+<rect class="contribution-cell level-1 active" x="754" y="124" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-11-07" data-count="40" style="--delay:3.144s">
 <title>40 contributions on November 07, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="770" y="28" width="13" height="13" rx="2" fill="#054ada" data-date="2026-11-08" data-count="39" style="--delay:2.995s">
+<rect class="contribution-cell level-1 active" x="770" y="28" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-11-08" data-count="39" style="--delay:2.995s">
 <title>39 contributions on November 08, 2026</title>
 </rect>
-<rect class="contribution-cell level-4 active" x="770" y="44" width="13" height="13" rx="2" fill="#78a9ff" data-date="2026-11-09" data-count="105" style="--delay:3.030s">
+<rect class="contribution-cell level-3 active" x="770" y="44" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-11-09" data-count="105" style="--delay:3.030s">
 <title>105 contributions on November 09, 2026</title>
 </rect>
-<rect class="contribution-cell level-4 active" x="770" y="60" width="13" height="13" rx="2" fill="#78a9ff" data-date="2026-11-10" data-count="90" style="--delay:3.066s">
+<rect class="contribution-cell level-2 active" x="770" y="60" width="13" height="13" rx="2" fill="#054ada" data-date="2026-11-10" data-count="90" style="--delay:3.066s">
 <title>90 contributions on November 10, 2026</title>
 </rect>
-<rect class="contribution-cell level-3 active" x="770" y="76" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-11-11" data-count="63" style="--delay:3.102s">
+<rect class="contribution-cell level-2 active" x="770" y="76" width="13" height="13" rx="2" fill="#054ada" data-date="2026-11-11" data-count="63" style="--delay:3.102s">
 <title>63 contributions on November 11, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="770" y="92" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-11-12" data-count="18" style="--delay:3.138s">
@@ -1025,13 +1025,13 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-2 active" x="770" y="124" width="13" height="13" rx="2" fill="#054ada" data-date="2026-11-14" data-count="50" style="--delay:3.209s">
 <title>50 contributions on November 14, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="786" y="28" width="13" height="13" rx="2" fill="#054ada" data-date="2026-11-15" data-count="35" style="--delay:3.060s">
+<rect class="contribution-cell level-1 active" x="786" y="28" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-11-15" data-count="35" style="--delay:3.060s">
 <title>35 contributions on November 15, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="786" y="44" width="13" height="13" rx="2" fill="#054ada" data-date="2026-11-16" data-count="39" style="--delay:3.095s">
+<rect class="contribution-cell level-1 active" x="786" y="44" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-11-16" data-count="39" style="--delay:3.095s">
 <title>39 contributions on November 16, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="786" y="60" width="13" height="13" rx="2" fill="#054ada" data-date="2026-11-17" data-count="44" style="--delay:3.131s">
+<rect class="contribution-cell level-1 active" x="786" y="60" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-11-17" data-count="44" style="--delay:3.131s">
 <title>44 contributions on November 17, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="786" y="76" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-11-18" data-count="9" style="--delay:3.167s">
@@ -1049,7 +1049,7 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-1 active" x="802" y="28" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-11-22" data-count="6" style="--delay:3.125s">
 <title>6 contributions on November 22, 2026</title>
 </rect>
-<rect class="contribution-cell level-3 active" x="802" y="44" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-11-23" data-count="67" style="--delay:3.161s">
+<rect class="contribution-cell level-2 active" x="802" y="44" width="13" height="13" rx="2" fill="#054ada" data-date="2026-11-23" data-count="67" style="--delay:3.161s">
 <title>67 contributions on November 23, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="802" y="60" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-11-24" data-count="11" style="--delay:3.196s">
@@ -1073,7 +1073,7 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-1 active" x="818" y="44" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-11-30" data-count="7" style="--delay:3.226s">
 <title>7 contributions on November 30, 2026</title>
 </rect>
-<rect class="contribution-cell level-3 active" x="818" y="60" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-12-01" data-count="68" style="--delay:3.261s">
+<rect class="contribution-cell level-2 active" x="818" y="60" width="13" height="13" rx="2" fill="#054ada" data-date="2026-12-01" data-count="68" style="--delay:3.261s">
 <title>68 contributions on December 01, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="818" y="76" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-12-02" data-count="25" style="--delay:3.297s">
@@ -1085,7 +1085,7 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-1 active" x="818" y="108" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-12-04" data-count="3" style="--delay:3.369s">
 <title>3 contributions on December 04, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="818" y="124" width="13" height="13" rx="2" fill="#054ada" data-date="2026-12-05" data-count="47" style="--delay:3.405s">
+<rect class="contribution-cell level-1 active" x="818" y="124" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-12-05" data-count="47" style="--delay:3.405s">
 <title>47 contributions on December 05, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="834" y="28" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-12-06" data-count="26" style="--delay:3.255s">
@@ -1094,16 +1094,16 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-1 active" x="834" y="44" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-12-07" data-count="25" style="--delay:3.291s">
 <title>25 contributions on December 07, 2026</title>
 </rect>
-<rect class="contribution-cell level-4 active" x="834" y="60" width="13" height="13" rx="2" fill="#78a9ff" data-date="2026-12-08" data-count="91" style="--delay:3.327s">
+<rect class="contribution-cell level-2 active" x="834" y="60" width="13" height="13" rx="2" fill="#054ada" data-date="2026-12-08" data-count="91" style="--delay:3.327s">
 <title>91 contributions on December 08, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="834" y="76" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-12-09" data-count="8" style="--delay:3.362s">
 <title>8 contributions on December 09, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="834" y="92" width="13" height="13" rx="2" fill="#054ada" data-date="2026-12-10" data-count="32" style="--delay:3.398s">
+<rect class="contribution-cell level-1 active" x="834" y="92" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-12-10" data-count="32" style="--delay:3.398s">
 <title>32 contributions on December 10, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="834" y="108" width="13" height="13" rx="2" fill="#054ada" data-date="2026-12-11" data-count="45" style="--delay:3.434s">
+<rect class="contribution-cell level-1 active" x="834" y="108" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-12-11" data-count="45" style="--delay:3.434s">
 <title>45 contributions on December 11, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="834" y="124" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-12-12" data-count="4" style="--delay:3.470s">
@@ -1115,10 +1115,10 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-1 active" x="850" y="44" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-12-14" data-count="3" style="--delay:3.356s">
 <title>3 contributions on December 14, 2026</title>
 </rect>
-<rect class="contribution-cell level-3 active" x="850" y="60" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-12-15" data-count="68" style="--delay:3.392s">
+<rect class="contribution-cell level-2 active" x="850" y="60" width="13" height="13" rx="2" fill="#054ada" data-date="2026-12-15" data-count="68" style="--delay:3.392s">
 <title>68 contributions on December 15, 2026</title>
 </rect>
-<rect class="contribution-cell level-2 active" x="850" y="76" width="13" height="13" rx="2" fill="#054ada" data-date="2026-12-16" data-count="31" style="--delay:3.427s">
+<rect class="contribution-cell level-1 active" x="850" y="76" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-12-16" data-count="31" style="--delay:3.427s">
 <title>31 contributions on December 16, 2026</title>
 </rect>
 <rect class="contribution-cell level-1 active" x="850" y="92" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-12-17" data-count="24" style="--delay:3.463s">
@@ -1136,21 +1136,24 @@ text { font-family:'IBM Plex Mono','IBM Plex Sans',ui-monospace,SFMono-Regular,C
 <rect class="contribution-cell level-1 active" x="866" y="44" width="13" height="13" rx="2" fill="#1c3153" data-date="2026-12-21" data-count="26" style="--delay:3.421s">
 <title>26 contributions on December 21, 2026</title>
 </rect>
-<rect class="contribution-cell level-3 active" x="866" y="60" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-12-22" data-count="78" style="--delay:3.457s">
+<rect class="contribution-cell level-2 active" x="866" y="60" width="13" height="13" rx="2" fill="#054ada" data-date="2026-12-22" data-count="78" style="--delay:3.457s">
 <title>78 contributions on December 22, 2026</title>
 </rect>
-<rect class="contribution-cell level-3 active" x="866" y="76" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-12-23" data-count="79" style="--delay:3.493s">
+<rect class="contribution-cell level-2 active" x="866" y="76" width="13" height="13" rx="2" fill="#054ada" data-date="2026-12-23" data-count="79" style="--delay:3.493s">
 <title>79 contributions on December 23, 2026</title>
 </rect>
-<rect class="contribution-cell level-3 active" x="866" y="92" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-12-24" data-count="75" style="--delay:3.528s">
-<title>75 contributions on December 24, 2026</title>
+<rect class="contribution-cell level-4 active" x="866" y="92" width="13" height="13" rx="2" fill="#78a9ff" data-date="2026-12-24" data-count="169" style="--delay:3.528s">
+<title>169 contributions on December 24, 2026</title>
 </rect>
-<rect class="contribution-cell level-3 active" x="866" y="108" width="13" height="13" rx="2" fill="#4589ff" data-date="2026-12-25" data-count="70" style="--delay:3.564s">
-<title>70 contributions on December 25, 2026</title>
+<rect class="contribution-cell level-4 active" x="866" y="108" width="13" height="13" rx="2" fill="#78a9ff" data-date="2026-12-25" data-count="198" style="--delay:3.564s">
+<title>198 contributions on December 25, 2026</title>
+</rect>
+<rect class="contribution-cell level-2 active" x="866" y="124" width="13" height="13" rx="2" fill="#054ada" data-date="2026-12-26" data-count="67" style="--delay:3.600s">
+<title>67 contributions on December 26, 2026</title>
 </rect>
 </g>
 <path d="M4 144H887" stroke="#1c3153"/>
 <circle cx="18" cy="155" r="3" fill="#42be65"/>
-<text x="29" y="159" class="footer-value">6,757 CONTRIBUTIONS / LAST 12 MONTHS</text>
-<text x="876" y="159" class="footer" text-anchor="end">CURRENT 86D  ·  LONGEST 86D  ·  UPDATED 25 DEC</text>
+<text x="29" y="159" class="footer-value">7,046 CONTRIBUTIONS / LAST 12 MONTHS</text>
+<text x="876" y="159" class="footer" text-anchor="end">CURRENT 87D  ·  LONGEST 87D  ·  UPDATED 26 DEC</text>
 </svg>

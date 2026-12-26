@@ -2,16 +2,16 @@
   "schema_version": 1,
   "username": "mertefesensoy",
   "source": "https://github.com/users/mertefesensoy/contributions",
-  "generated_at": "2026-12-25T13:58:56Z",
+  "generated_at": "2026-12-26T13:22:44Z",
   "range": {
     "start": "2025-12-21",
-    "end": "2026-12-25",
-    "days": 370
+    "end": "2026-12-26",
+    "days": 371
   },
   "stats": {
-    "yearly_total": 6757,
-    "current_streak": 86,
-    "longest_streak": 86,
+    "yearly_total": 7046,
+    "current_streak": 87,
+    "longest_streak": 87,
     "best_day": {
       "date": "2026-10-14",
       "count": 246
@@ -29,7 +29,7 @@
       "2026-09": 1214,
       "2026-10": 1606,
       "2026-11": 1192,
-      "2026-12": 900
+      "2026-12": 1189
     }
   },
   "days": [
@@ -121,7 +121,7 @@
     {
       "date": "2026-01-07",
       "count": 30,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-01-08",
@@ -146,7 +146,7 @@
     {
       "date": "2026-01-12",
       "count": 98,
-      "level": 4
+      "level": 2
     },
     {
       "date": "2026-01-13",
@@ -286,7 +286,7 @@
     {
       "date": "2026-02-09",
       "count": 32,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-02-10",
@@ -816,7 +816,7 @@
     {
       "date": "2026-05-26",
       "count": 38,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-05-27",
@@ -846,7 +846,7 @@
     {
       "date": "2026-06-01",
       "count": 62,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-06-02",
@@ -1156,7 +1156,7 @@
     {
       "date": "2026-08-02",
       "count": 36,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-08-03",
@@ -1181,7 +1181,7 @@
     {
       "date": "2026-08-07",
       "count": 37,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-08-08",
@@ -1216,7 +1216,7 @@
     {
       "date": "2026-08-14",
       "count": 31,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-08-15",
@@ -1231,7 +1231,7 @@
     {
       "date": "2026-08-17",
       "count": 33,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-08-18",
@@ -1246,7 +1246,7 @@
     {
       "date": "2026-08-20",
       "count": 34,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-08-21",
@@ -1276,22 +1276,22 @@
     {
       "date": "2026-08-26",
       "count": 43,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-08-27",
       "count": 43,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-08-28",
       "count": 64,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-08-29",
       "count": 30,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-08-30",
@@ -1301,17 +1301,17 @@
     {
       "date": "2026-08-31",
       "count": 32,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-09-01",
       "count": 117,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-09-02",
       "count": 59,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-09-03",
@@ -1326,32 +1326,32 @@
     {
       "date": "2026-09-05",
       "count": 68,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-09-06",
       "count": 47,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-09-07",
       "count": 68,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-09-08",
       "count": 34,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-09-09",
       "count": 74,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-09-10",
       "count": 117,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-09-11",
@@ -1361,7 +1361,7 @@
     {
       "date": "2026-09-12",
       "count": 46,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-09-13",
@@ -1371,27 +1371,27 @@
     {
       "date": "2026-09-14",
       "count": 45,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-09-15",
       "count": 96,
-      "level": 4
+      "level": 2
     },
     {
       "date": "2026-09-16",
       "count": 95,
-      "level": 4
+      "level": 2
     },
     {
       "date": "2026-09-17",
       "count": 79,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-09-18",
       "count": 35,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-09-19",
@@ -1466,7 +1466,7 @@
     {
       "date": "2026-10-03",
       "count": 32,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-10-04",
@@ -1516,7 +1516,7 @@
     {
       "date": "2026-10-13",
       "count": 61,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-10-14",
@@ -1531,7 +1531,7 @@
     {
       "date": "2026-10-16",
       "count": 105,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-10-17",
@@ -1541,22 +1541,22 @@
     {
       "date": "2026-10-18",
       "count": 38,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-10-19",
       "count": 31,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-10-20",
       "count": 116,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-10-21",
       "count": 31,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-10-22",
@@ -1566,17 +1566,17 @@
     {
       "date": "2026-10-23",
       "count": 46,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-10-24",
       "count": 60,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-10-25",
       "count": 68,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-10-26",
@@ -1596,7 +1596,7 @@
     {
       "date": "2026-10-29",
       "count": 77,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-10-30",
@@ -1606,12 +1606,12 @@
     {
       "date": "2026-10-31",
       "count": 49,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-01",
       "count": 79,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-11-02",
@@ -1621,47 +1621,47 @@
     {
       "date": "2026-11-03",
       "count": 32,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-04",
       "count": 31,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-05",
       "count": 128,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-11-06",
       "count": 99,
-      "level": 4
+      "level": 2
     },
     {
       "date": "2026-11-07",
       "count": 40,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-08",
       "count": 39,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-09",
       "count": 105,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-11-10",
       "count": 90,
-      "level": 4
+      "level": 2
     },
     {
       "date": "2026-11-11",
       "count": 63,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-11-12",
@@ -1681,17 +1681,17 @@
     {
       "date": "2026-11-15",
       "count": 35,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-16",
       "count": 39,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-17",
       "count": 44,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-18",
@@ -1721,7 +1721,7 @@
     {
       "date": "2026-11-23",
       "count": 67,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-11-24",
@@ -1761,7 +1761,7 @@
     {
       "date": "2026-12-01",
       "count": 68,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-12-02",
@@ -1781,7 +1781,7 @@
     {
       "date": "2026-12-05",
       "count": 47,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-12-06",
@@ -1796,7 +1796,7 @@
     {
       "date": "2026-12-08",
       "count": 91,
-      "level": 4
+      "level": 2
     },
     {
       "date": "2026-12-09",
@@ -1806,12 +1806,12 @@
     {
       "date": "2026-12-10",
       "count": 32,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-12-11",
       "count": 45,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-12-12",
@@ -1831,12 +1831,12 @@
     {
       "date": "2026-12-15",
       "count": 68,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-12-16",
       "count": 31,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-12-17",
@@ -1866,22 +1866,27 @@
     {
       "date": "2026-12-22",
       "count": 78,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-12-23",
       "count": 79,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-12-24",
-      "count": 75,
-      "level": 3
+      "count": 169,
+      "level": 4
     },
     {
       "date": "2026-12-25",
-      "count": 70,
-      "level": 3
+      "count": 198,
+      "level": 4
+    },
+    {
+      "date": "2026-12-26",
+      "count": 67,
+      "level": 2
     }
   ]
 }
