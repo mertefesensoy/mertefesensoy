@@ -2,7 +2,7 @@
   "schema_version": 1,
   "username": "mertefesensoy",
   "source": "https://api.github.com/search/issues",
-  "generated_at": "2026-12-28T16:53:47Z",
+  "generated_at": "2026-12-29T15:11:17Z",
   "excluded_owners": [
     "beelink-cn",
     "cassandra-collective",
@@ -21,7 +21,7 @@
   ],
   "stats": {
     "merged": 21,
-    "open": 7,
+    "open": 8,
     "closed": 9,
     "repositories": 13,
     "last_merged": "2026-12-15"
@@ -36,7 +36,7 @@
     {
       "repo": "zowe/zowe-mcp",
       "merged": 6,
-      "open": 0,
+      "open": 1,
       "closed": 2
     },
     {
@@ -241,6 +241,17 @@
     }
   ],
   "open": [
+    {
+      "repo": "zowe/zowe-mcp",
+      "number": 190,
+      "title": "fix(deps): restore the production audit gate",
+      "url": "https://github.com/zowe/zowe-mcp/pull/190",
+      "state": "open",
+      "draft": false,
+      "created": "2026-12-29",
+      "merged": null,
+      "closed": null
+    },
     {
       "repo": "zowe/zowe-explorer-vscode",
       "number": 4654,
